@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NGO Website</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="container flex">
+        <div class="logo">NGO Logo</div>
+        <nav id="nav-menu" class="nav-menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#work" class="nav-link">Work</a>
+          <a href="#donate" class="nav-link">Donate</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+          &#9776;
+        </button>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-content container">
+        <h1>Helping Hands for a Better Tomorrow</h1>
+        <p>Together, we can make a difference in people's lives.</p>
+        <a href="#donate" class="btn-primary">Donate Now</a>
+      </div>
+    </section>
+
+    <section id="about" class="about container flex">
+      <div class="about-text">
+        <h2>About Our NGO</h2>
+        <p>
+          We are dedicated to improving lives through community support and
+          sustainable development projects, reaching out to those in need around
+          the world.
+        </p>
+      </div>
+      <div class="about-image">
+        <img
+          src="https://i.pinimg.com/736x/ac/7c/70/ac7c70293f507268b2fc091a10dc9f60.jpg"
+          alt="About our NGO"
+        />
+      </div>
+    </section>
+
+    <section id="work" class="work container">
+      <h2>Our Work</h2>
+      <div class="cards flex">
+        <article class="card">
+          <img
+            src="https://i.pinimg.com/736x/2d/d6/b9/2dd6b9bb74af1a1ec6592ec722fa3ff5.jpg"
+            alt="Project 1"
+          />
+          <h3>Clean Water Initiative</h3>
+          <p>Providing clean drinking water to remote villages.</p>
+        </article>
+        <article class="card">
+          <img
+            src="https://i.pinimg.com/1200x/63/60/eb/6360ebe8c175e7e5b348054ad75f69b6.jpg"
+            alt="Project 2"
+          />
+          <h3>Education for All</h3>
+          <p>
+            Supporting children with educational resources and scholarships.
+          </p>
+        </article>
+        <article class="card">
+          <img
+            src="https://i.pinimg.com/736x/9b/ea/82/9bea82852de84d0d5f882e3ae4a58788.jpg"
+            alt="Project 3"
+          />
+          <h3>Healthcare Access</h3>
+          <p>Organizing medical camps and promoting health awareness.</p>
+        </article>
+        <article class="card">
+          <img
+            src="https://i.pinimg.com/736x/cc/05/10/cc0510ccba9cd3ca2a94e64a7d9932b9.jpg"
+            alt="Project 4"
+          />
+          <h3>Environmental Conservation</h3>
+          <p>Promoting sustainable practices and tree plantation drives.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="donate" class="donate container">
+      <h2>Donate</h2>
+      <div class="preset-buttons flex">
+        <button class="preset-amt" data-amount="100">₹100</button>
+        <button class="preset-amt" data-amount="500">₹500</button>
+        <button class="preset-amt" data-amount="1000">₹1000</button>
+      </div>
+      <form id="donate-form" class="donate-form">
+        <label for="custom-amount">Enter Custom Amount</label>
+        <input
+          type="text"
+          id="custom-amount"
+          name="custom-amount"
+          placeholder="₹"
+        />
+        <button type="submit" class="btn-primary">Donate</button>
+        <p id="donate-error" class="error-message"></p>
+      </form>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact Us</h2>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Your name"
+          required
+        />
+
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Your email"
+          required
+        />
+
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          placeholder="Your message"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p id="contact-error" class="error-message"></p>
+      </form>
+    </section>
+
+    <footer>
+      <div class="container flex">
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook" class="social-icon">Fb</a>
+          <a href="#" aria-label="Twitter" class="social-icon">Tw</a>
+          <a href="#" aria-label="Instagram" class="social-icon">Ig</a>
+        </div>
+        <div class="copyright">&copy; 2025 NGO Name. All rights reserved.</div>
+      </div>
+    </footer>
+  </body>
+</html>
